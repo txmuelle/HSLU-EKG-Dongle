@@ -30,8 +30,8 @@ namespace EKG_Viewer
             : base(filename)
         {
             DateTime dateTime = DateTime.Now;
-            date = dateTime.ToString("dd/MM/yyyy HH/mm/ss");
-            fs = new FileStream(("Messung vom " + date + ".csv"), FileMode.Create);
+            date = dateTime.ToString("yyyy-MM-dd_HHmmss");
+            fs = new FileStream(("EKG_Messung_vom_" + date + ".csv"), FileMode.Create);
             sw = new StreamWriter(fs);
         }
 
